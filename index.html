@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#101114" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Titan3D" />
+  <title>Titan3D | چاپ سه‌بعدی حرفه‌ای، فیگور و قطعات سفارشی</title>
+  <meta name="description" content="Titan3D — فروشگاه تخصصی محصولات چاپ سه‌بعدی، فیگورهای کلکسیونی، اکسسوری گیمینگ، دکوراسیون و چاپ سفارشی." />
+  <link rel="canonical" href="https://titan3d.ir/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Titan3D | ایده‌هایت را به واقعیت تبدیل کن" />
+  <meta property="og:description" content="چاپ سه‌بعدی دقیق، طراحی خاص و شخصی‌سازی جزئیات؛ چیزی بساز که فقط متعلق به توست." />
+  <meta property="og:url" content="https://titan3d.ir/" />
+  <meta property="og:image" content="https://titan3d.ir/assets/images/og-image.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/images/icon-192.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Welcome popup -->
+  <div class="welcome-modal" id="welcomeModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-modal__overlay" data-close-welcome></div>
+    <section class="welcome-modal__panel glass">
+      <button class="icon-btn welcome-modal__close" type="button" data-close-welcome aria-label="بستن">×</button>
+      <div class="welcome-modal__mark">🐉</div>
+      <span class="channel-modal__eyebrow">WELCOME TO TITAN3D</span>
+      <h2 id="welcomeTitle">به دنیای Titan3D خوش آمدید</h2>
+      <p>ایده‌ات را انتخاب کن، رنگ و اندازه را سفارشی کن و سفارش خودت را ثبت کن.</p>
+      <div class="welcome-modal__actions"><a class="btn btn--primary" href="#products" data-close-welcome>مشاهده محصولات</a><button class="btn btn--ghost" type="button" data-close-welcome>فعلاً بستن</button></div>
+    </section>
+  </div>
+
+
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb--red"></div>
+    <div class="bg-orb bg-orb--orange"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+<!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Titan3D">
+        <svg class="logo__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs><linearGradient id="lgLogo" x1="0" y1="0" x2="48" y2="48"><stop offset="0" stop-color="#FF7A00"/><stop offset="1" stop-color="#E2001A"/></linearGradient></defs>
+          <path d="M24 3 L42 13 V35 L24 45 L6 35 V13 Z" stroke="url(#lgLogo)" stroke-width="2.2" fill="rgba(226,0,26,0.08)"/>
+          <path d="M15 17 H33 M24 17 V33" stroke="url(#lgLogo)" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="24" cy="17" r="2.4" fill="url(#lgLogo)"/>
+        </svg>
+        <span class="logo__text">Titan<span class="logo__accent">3D</span></span>
+      </a>
+
+      <nav class="nav" aria-label="منوی اصلی">
+        <a href="#home" class="nav__link">خانه</a>
+        <a href="#products" class="nav__link">محصولات</a>
+        <!-- Mega menu trigger -->
+        <div class="nav__mega" id="megaTrigger">
+          <button class="nav__link nav__link--mega" aria-haspopup="true" aria-expanded="false">
+            دسته‌بندی‌ها
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="megamenu glass" id="megaMenu" role="menu" aria-label="دسته‌بندی محصولات">
+            <div class="megamenu__grid">
+              <a href="#products" class="megamenu__item" data-cat-link="figures">
+                <span class="megamenu__icon">🐉</span>
+                <div><strong>فیگورهای چاپ سه‌بعدی</strong><small>اژدها، مینیاتور، کلکسیونی</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="keychains">
+                <span class="megamenu__icon">🔑</span>
+                <div><strong>جاکلیدی</strong><small>اسم سفارشی، لوگو</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="gaming">
+                <span class="megamenu__icon">🎮</span>
+                <div><strong>اکسسوری گیمینگ</strong><small>استند دسته، هولدر</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="decor">
+                <span class="megamenu__icon">🏠</span>
+                <div><strong>دکوراسیون خانه</strong><small>چراغ ماه، گلدان</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="tools">
+                <span class="megamenu__icon">🔧</span>
+                <div><strong>ابزار کاربردی</strong><small>سازمان‌دهنده کابل</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="printer">
+                <span class="megamenu__icon">🖨️</span>
+                <div><strong>لوازم پرینتر</strong><small>نازل، فن‌داکت</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="filament">
+                <span class="megamenu__icon">🧵</span>
+                <div><strong>فیلامنت و مواد</strong><small>PLA+، PETG، رزین</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="custom">
+                <span class="megamenu__icon">✨</span>
+                <div><strong>چاپ سفارشی</strong><small>فایل خودت را بفرست</small></div>
+              </a>
+              <a href="#products" class="megamenu__item" data-cat-link="special">
+                <span class="megamenu__icon">⭐</span>
+                <div><strong>محصولات ویژه</strong><small>انتخاب Titan3D</small></div>
+              </a>
+            </div>
+            <div class="megamenu__promo">
+              <span class="megamenu__promo-tag">🔥 پیشنهاد هفته</span>
+              <p>تا ۳۰٪ تخفیف روی فیگورهای کلکسیونی</p>
+              <a href="#products" class="btn btn--primary btn--sm">مشاهده</a>
+            </div>
+          </div>
+        </div>
+        <a href="#custom" class="nav__link">سفارش اختصاصی</a>
+        <a href="#about" class="nav__link">درباره ما</a>
+        <a href="#contact" class="nav__link">تماس</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="search" role="search">
+          <svg class="search__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="searchInput" class="search__input" placeholder="جستجوی محصول..." aria-label="جستجو" />
+        </div>
+        <button class="icon-btn" id="themeToggle" aria-label="تغییر تم" title="تغییر تم">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 13.2A8.5 8.5 0 0 1 10.8 3 8.5 8.5 0 1 0 21 13.2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn icon-btn--badge" id="favBtn" aria-label="علاقه‌مندی‌ها" title="علاقه‌مندی‌ها">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.35-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.65 12 20 12 20Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span class="badge" id="favCount">0</span>
+        </button>
+        <button class="icon-btn icon-btn--badge" id="cartBtn" aria-label="سبد خرید" title="سبد خرید">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="18" cy="20" r="1.4" fill="currentColor"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="store-announcement" role="status"><span>✦ ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان</span><i></i><span>قیمت‌ها طبق آخرین بروزرسانی فروشگاه</span></div>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content glass">
+          <span class="hero__eyebrow">✦ چاپ سه‌بعدی حرفه‌ای در ایران</span>
+          <h1 class="hero__title">از ایده تا<br/>یک اثر واقعی</h1>
+          <p class="hero__desc">چاپ سه‌بعدی دقیق، طراحی خاص و شخصی‌سازی جزئیات؛ چیزی بساز که فقط متعلق به توست.</p>
+          <div class="hero__cta">
+            <a href="#products" class="btn btn--primary">مشاهده محصولات</a>
+            <a href="#custom" class="btn btn--ghost">سفارش اختصاصی</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><strong>+۵۰۰</strong><span>سفارش موفق</span></div>
+            <div class="hero__stat"><strong>+۴۰</strong><span>محصول متنوع</span></div>
+            <div class="hero__stat"><strong>۲۴/۷</strong><span>پشتیبانی</span></div>
+          </div>
+        </div>
+        <div class="hero__object" aria-hidden="true">
+          <div class="hero__dragon-stage">
+            <span class="hero__dragon-ring hero__dragon-ring--one"></span>
+            <span class="hero__dragon-ring hero__dragon-ring--two"></span>
+            <span class="hero__dragon-glow"></span>
+            <img class="hero__dragon" src="assets/images/titan-dragon-hero.png" alt="" loading="eager" />
+            <span class="hero__dragon-chip hero__dragon-chip--top">3D PRINT LAB</span>
+            <span class="hero__dragon-chip hero__dragon-chip--bottom">DESIGN · PRINT · CREATE</span>
+          </div>
+          <div class="print-orbit print-orbit--one"></div>
+          <div class="print-orbit print-orbit--two"></div>
+          <div class="print-cube">
+            <span class="print-cube__face print-cube__face--front"></span>
+            <span class="print-cube__face print-cube__face--back"></span>
+            <span class="print-cube__face print-cube__face--right"></span>
+            <span class="print-cube__face print-cube__face--left"></span>
+            <span class="print-cube__face print-cube__face--top"></span>
+            <span class="print-cube__face print-cube__face--bottom"></span>
+          </div>
+          <span class="hero__object-label">TITAN 3D / PRINT LAB</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo / Discount banners -->
+    <section class="section section--tight" id="promos">
+      <div class="container">
+        <div class="promo-grid">
+          <article class="promo promo--big glass">
+            <span class="promo__tag">🔥 تخفیف ویژه</span>
+            <h3 class="promo__title">تا ۳۰٪ تخفیف<br/>روی فیگورهای کلکسیونی</h3>
+            <p class="promo__desc">فرصت محدود — تا پایان هفته</p>
+            <a href="#products" class="btn btn--primary btn--sm">خرید کن</a>
+            <span class="promo__emoji" aria-hidden="true">🐉</span>
+          </article>
+          <article class="promo glass">
+            <span class="promo__tag">✨ جدید</span>
+            <h3 class="promo__title">اکسسوری گیمینگ</h3>
+            <p class="promo__desc">استند دسته، هولدر هدفون و...</p>
+            <a href="#products" class="btn btn--ghost btn--sm">مشاهده</a>
+            <span class="promo__emoji" aria-hidden="true">🎮</span>
+          </article>
+          <article class="promo glass">
+            <span class="promo__tag">🎁 سفارشی</span>
+            <h3 class="promo__title">جاکلیدی اسم خودت</h3>
+            <p class="promo__desc">از ۹۵٬۰۰۰ تومان</p>
+            <a href="#products" class="btn btn--ghost btn--sm">سفارش</a>
+            <span class="promo__emoji" aria-hidden="true">🔑</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">محصولات</h2>
+          <p class="section__sub">انتخاب‌شده برای کیفیت و جزئیات</p>
+        </div>
+        <div class="toolbar glass">
+          <div class="toolbar__filters" id="filterChips"></div>
+          <div class="toolbar__right">
+            <select id="sortSelect" class="select" aria-label="مرتب‌سازی">
+              <option value="featured">پیشنهاد ویژه</option>
+              <option value="newest">جدیدترین</option>
+              <option value="priceAsc">ارزان‌ترین</option>
+              <option value="priceDesc">گران‌ترین</option>
+              <option value="alpha">الفبایی</option>
+            </select>
+            <button class="btn btn--ghost btn--sm" id="clearFilters">پاک کردن فیلترها</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <p>محصولی با این مشخصات پیدا نشد.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Order -->
+    <section class="section" id="custom">
+      <div class="container">
+        <div class="custom glass">
+          <div class="custom__info">
+            <h2 class="section__title">ایده‌ای داری؟ ما می‌سازیمش!</h2>
+            <p class="section__sub">فایل سه‌بعدی، تصویر یا طرح موردنظرت را ارسال کن تا امکان ساخت، جنس، رنگ، زمان تولید و هزینه را بررسی کنیم.</p>
+            <ul class="custom__list">
+              <li>✓ پشتیبانی از STL، OBJ، 3MF و تصاویر</li>
+              <li>✓ انتخاب رنگ و متریال</li>
+              <li>✓ مشاوره رایگان قبل از ساخت</li>
+            </ul>
+          </div>
+          <form class="custom__form" id="customForm">
+            <label class="field">
+              <span>فایل طرح (STL / OBJ / 3MF / تصویر)</span>
+              <input type="file" id="customFile" accept=".stl,.obj,.3mf,.zip,.jpg,.jpeg,.png,.webp" />
+            </label>
+            <label class="field">
+              <span>توضیحات</span>
+              <textarea id="customDesc" rows="3" placeholder="مثلاً: یک فیگور اژدها به ارتفاع ۱۵ سانتی‌متر..."></textarea>
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span>رنگ دلخواه</span>
+                <select id="customColor">
+                  <option>مشکی</option><option>سفید</option><option>قرمز</option>
+                  <option>نارنجی</option><option>خاکستری</option><option>سفارشی</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>اندازه تقریبی (cm)</span>
+                <input type="text" id="customSize" placeholder="مثلاً ۱۵" />
+              </label>
+            </div>
+            <div class="field-row">
+              <label class="field"><span>طول (cm)</span><input type="number" id="customLength" min="0" step="0.1" placeholder="مثلاً ۱۵"></label>
+              <label class="field"><span>عرض (cm)</span><input type="number" id="customWidth" min="0" step="0.1" placeholder="مثلاً ۱۰"></label>
+              <label class="field"><span>ارتفاع (cm)</span><input type="number" id="customHeight" min="0" step="0.1" placeholder="مثلاً ۸"></label>
+            </div>
+            <div class="field-row">
+              <label class="field"><span>جنس / متریال</span><select id="customMaterial"><option>PLA</option><option>PLA+</option><option>PETG</option><option>ABS</option><option>رزین</option><option>انتخاب با مشاوره</option></select></label>
+              <label class="field"><span>کیفیت چاپ</span><select id="customQuality"><option>استاندارد</option><option>کیفیت بالا</option><option>جزئیات خیلی بالا</option></select></label>
+              <label class="field"><span>تعداد</span><input type="number" id="customQty" min="1" value="1"></label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">ثبت درخواست سفارشی</button>
+            <p class="form-note">⚠️ فایل شما در سرور ذخیره نمی‌شود؛ پس از کلیک، فایل را در واتساپ ارسال کنید.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">چرا Titan3D؟</h2>
+          <p class="section__sub">کیفیت، دقت و پشتیبانی در هر سفارش</p>
+        </div>
+        <div class="benefit-grid" id="benefitGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact glass">
+          <div>
+            <h2 class="section__title">با ما در ارتباط باشید</h2>
+            <p class="section__sub">سؤال، سفارش یا مشاوره؟ از طریق پیام‌رسان‌ها در دسترس هستیم.</p>
+            <div class="contact__channels">
+              <a href="https://wa.me/989017375373" target="_blank" rel="noopener" class="channel channel--wa" aria-label="واتساپ">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.6 14.3c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9-2.5-1.1-4.1-3.6-4.2-3.8-.1-.2-1-1.3-1-2.5 0-1.2.6-1.8.9-2 .2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.8c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.2.3.7 1.1 1.6 1.8 1.1.9 1.9 1.2 2.2 1.3.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.2.4.3.1.2.1.6-.1 1.2Z"/></svg>
+                <span>واتساپ</span>
+              </a>
+              <a href="https://t.me/titan3d_ir" target="_blank" rel="noopener" class="channel channel--tg" aria-label="تلگرام">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.3-.1-.5-.6-.2L6.2 13.3 1.4 11.8c-1-.3-1-1 .2-1.5l19.1-7.4c.9-.3 1.6.2 1.2 1.4Z"/></svg>
+                <span>تلگرام</span>
+              </a>
+              <a href="https://instagram.com/titan3d.ir" target="_blank" rel="noopener" class="channel channel--ig" aria-label="اینستاگرام">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+                <span>اینستاگرام</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact__meta">
+            <div class="contact__row"><span>واتساپ:</span><a href="https://wa.me/989017375373" target="_blank" rel="noopener" dir="ltr">+98 901 737 5373</a></div>
+            <div class="contact__row"><span>وب‌سایت:</span><a href="https://titan3d.ir" dir="ltr">titan3d.ir</a></div>
+            <div class="contact__row"><span>ساعات پاسخگویی:</span><span>۹ صبح – ۹ شب</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (desktop) -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="logo">
+          <svg class="logo__mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 3 L42 13 V35 L24 45 L6 35 V13 Z" stroke="#E2001A" stroke-width="2.2" fill="rgba(226,0,26,0.08)"/><path d="M15 17 H33 M24 17 V33" stroke="#FF7A00" stroke-width="3" stroke-linecap="round"/></svg>
+          <span class="logo__text">Titan<span class="logo__accent">3D</span></span>
+        </a>
+        <p>فروشگاه تخصصی محصولات و خدمات چاپ سه‌بعدی. از فیگورهای کلکسیونی تا قطعات صنعتی سفارشی.</p>
+      </div>
+      <div class="footer__col">
+        <h4>دسترسی سریع</h4>
+        <a href="#home">خانه</a><a href="#products">محصولات</a>
+        <a href="#categories">دسته‌بندی‌ها</a><a href="#custom">سفارش اختصاصی</a>
+      </div>
+      <div class="footer__col">
+        <h4>دسته‌بندی‌ها</h4>
+        <a href="#products" data-footer-cat="figures">فیگورها</a>
+        <a href="#products" data-footer-cat="keychains">جاکلیدی</a>
+        <a href="#products" data-footer-cat="gaming">اکسسوری گیمینگ</a>
+        <a href="#products" data-footer-cat="decor">دکوراسیون</a>
+      </div>
+      <div class="footer__col">
+        <h4>ارتباط</h4>
+        <a href="https://wa.me/989017375373" target="_blank" rel="noopener">واتساپ</a>
+        <a href="https://t.me/titan3d_ir" target="_blank" rel="noopener">تلگرام</a>
+        <a href="https://instagram.com/titan3d.ir" target="_blank" rel="noopener">اینستاگرام</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© <span id="year"></span> Titan3D — تمامی حقوق محفوظ است.</span>
+        <span>ساخته‌شده با ❤️ در ایران</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom nav: exactly five destinations -->
+  <nav class="bottom-nav glass" aria-label="منوی پایین موبایل">
+    <a href="#home" class="bottom-nav__item is-active" data-nav="home">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 11l9-8 9 8v9a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2v-9Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>خانه</span>
+    </a>
+    <button type="button" class="bottom-nav__item" id="mobileMegaBtn" aria-label="محصولات و دسته‌بندی‌ها">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 7l8-4 8 4v10l-8 4-8-4V7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M4 7l8 4 8-4M12 11v10" stroke="currentColor" stroke-width="2"/></svg><span>محصولات</span>
+    </button>
+    <button type="button" class="bottom-nav__item" id="bottomCart" aria-label="سبد خرید">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 4h2l2.4 12.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="18" cy="20" r="1.4" fill="currentColor"/></svg><span>سبد خرید</span><b class="bottom-nav__badge" id="bottomCartCount">0</b>
+    </button>
+    <button type="button" class="bottom-nav__item" id="bottomFav" aria-label="علاقه‌مندی‌ها">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.35-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.65 12 20 12 20Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>علاقه‌مندی</span><b class="bottom-nav__badge" id="bottomFavCount">0</b>
+    </button>
+    <a href="#contact" class="bottom-nav__item" data-nav="contact">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v11H8l-4 4V5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>تماس با ما</span>
+    </a>
+  </nav>
+
+  <!-- Mobile menu sheet (slide up) -->
+  <div class="mobile-sheet" id="mobileSheet" aria-hidden="true">
+    <div class="mobile-sheet__overlay" data-close-sheet></div>
+    <div class="mobile-sheet__panel glass">
+      <div class="mobile-sheet__head">
+        <h3>دسته‌بندی‌ها</h3>
+        <button class="icon-btn" data-close-sheet aria-label="بستن">✕</button>
+      </div>
+      <div class="mobile-sheet__grid">
+        <a href="#products" class="mobile-sheet__item" data-cat-link="figures"><span>🐉</span> فیگورها</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="keychains"><span>🔑</span> جاکلیدی</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="gaming"><span>🎮</span> گیمینگ</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="decor"><span>🏠</span> دکوراسیون</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="tools"><span>🔧</span> ابزار</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="printer"><span>🖨️</span> لوازم پرینتر</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="filament"><span>🧵</span> فیلامنت</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="custom"><span>✨</span> سفارشی</a>
+        <a href="#products" class="mobile-sheet__item" data-cat-link="special"><span>⭐</span> ویژه</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="سبد خرید">
+    <div class="drawer__overlay" data-close-drawer></div>
+    <div class="drawer__panel glass">
+      <div class="drawer__head">
+        <h3>سبد خرید</h3>
+        <button class="icon-btn" data-close-drawer aria-label="بستن">✕</button>
+      </div>
+      <div class="drawer__body" id="cartItems"></div>
+      <div class="drawer__foot">
+        <div class="drawer__total"><span>مجموع:</span><strong id="cartTotal">۰ تومان</strong></div>
+        <button class="btn btn--primary btn--full" id="checkoutBtn">انتخاب روش ثبت سفارش</button>
+        <p class="form-note">سفارش شما پس از ارسال پیام در واتساپ نهایی می‌شود.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Favorites Drawer -->
+  <aside class="drawer" id="favDrawer" aria-hidden="true" aria-label="علاقه‌مندی‌ها">
+    <div class="drawer__overlay" data-close-drawer></div>
+    <div class="drawer__panel glass">
+      <div class="drawer__head">
+        <h3>علاقه‌مندی‌ها</h3>
+        <button class="icon-btn" data-close-drawer aria-label="بستن">✕</button>
+      </div>
+      <div class="drawer__body" id="favItems"></div>
+    </div>
+  </aside>
+
+  <!-- Customer invoice details -->
+  <div class="customer-modal" id="customerModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="customerTitle">
+    <div class="customer-modal__overlay" data-close-customer></div>
+    <form class="customer-modal__panel glass" id="customerForm">
+      <button class="icon-btn customer-modal__close" type="button" data-close-customer aria-label="بستن">×</button>
+      <span class="channel-modal__eyebrow">ORDER INVOICE</span><h3 id="customerTitle">اطلاعات فاکتور و ارسال</h3>
+      <p>این اطلاعات همراه جزئیات سفارش برای شما ارسال می‌شود.</p>
+      <div class="customer-grid">
+        <label class="field"><span>نام</span><input id="buyerFirst" required autocomplete="given-name" placeholder="نام"></label>
+        <label class="field"><span>نام خانوادگی</span><input id="buyerLast" required autocomplete="family-name" placeholder="نام خانوادگی"></label>
+        <label class="field"><span>شماره موبایل</span><input id="buyerPhone" required type="tel" inputmode="tel" autocomplete="tel" placeholder="09xxxxxxxxx" pattern="[0-9۰-۹+()\- ]{10,16}"></label>
+        <label class="field customer-grid__wide"><span>آدرس کامل</span><textarea id="buyerAddress" required rows="3" autocomplete="street-address" placeholder="استان، شهر، خیابان، پلاک، واحد و کدپستی"></textarea></label>
+        <label class="field customer-grid__wide"><span>توضیحات ارسال (اختیاری)</span><input id="buyerNote" placeholder="مثلاً زمان مناسب تحویل"></label>
+      </div>
+      <button class="btn btn--primary btn--full" type="submit">ادامه و انتخاب روش ارسال</button>
+    </form>
+  </div>
+
+  <!-- Checkout channel chooser -->
+  <div class="channel-modal" id="channelModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="channelTitle">
+    <div class="channel-modal__overlay" data-close-channel></div>
+    <div class="channel-modal__panel glass">
+      <button class="icon-btn channel-modal__close" type="button" data-close-channel aria-label="بستن">×</button>
+      <span class="channel-modal__eyebrow">TITAN3D CHECKOUT</span>
+      <h3 id="channelTitle">روش ارسال سفارش</h3>
+      <p>گفتگو در پیام‌رسان انتخابی باز می‌شود؛ ارسال نهایی با تأیید شماست.</p>
+      <div class="channel-modal__choices">
+        <button type="button" class="channel-choice" data-channel="whatsapp"><b><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1C18.7 23.7 24 18.4 24 11.9c0-3.2-1.2-6.2-3.5-8.4ZM12.1 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.4 4.7Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg></b><span>واتساپ</span></button>
+        <button type="button" class="channel-choice" data-channel="telegram"><b><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.4 2.2 19 21c-.2 1.3-.9 1.6-1.9 1l-5.3-3.9-2.6 2.5c-.3.3-.6.6-1.2.6l.4-5.4 9.9-9c.4-.4-.1-.6-.7-.2L5.4 14.3.2 12.7c-1.1-.4-1.1-1.1.2-1.6L20.7 3c1-.4 1.9.2 1.7-.8Z"/></svg></b><span>تلگرام</span></button>
+        <button type="button" class="channel-choice" data-channel="instagram"><b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></b><span>اینستاگرام</span></button>
+        <button type="button" class="channel-choice channel-choice--both" data-channel="both"><b>✦</b><span>هر دو پیام‌رسان</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__panel glass" id="modalContent"></div>
+  </div>
+
+  <!-- Floating social -->
+  <div class="floating-social">
+    <a href="https://wa.me/989017375373" target="_blank" rel="noopener" class="float-btn float-btn--wa" aria-label="واتساپ">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.6 14.3c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9-2.5-1.1-4.1-3.6-4.2-3.8-.1-.2-1-1.3-1-2.5 0-1.2.6-1.8.9-2 .2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 1.8c.1.2.1.4 0 .6l-.4.5c-.1.2-.3.3-.1.6.2.3.7 1.1 1.6 1.8 1.1.9 1.9 1.2 2.2 1.3.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.2.1.4.2.4.3.1.2.1.6-.1 1.2Z"/></svg>
+    </a>
+    <a href="https://t.me/titan3d_ir" target="_blank" rel="noopener" class="float-btn float-btn--tg" aria-label="تلگرام">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.3-.1-.5-.6-.2L6.2 13.3 1.4 11.8c-1-.3-1-1 .2-1.5l19.1-7.4c.9-.3 1.6.2 1.2 1.4Z"/></svg>
+    </a>
+    <a href="https://instagram.com/titan3d.ir" target="_blank" rel="noopener" class="float-btn float-btn--ig" aria-label="اینستاگرام">
+      <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+    </a>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <!-- PWA install prompt: visible immediately, stays in normal document flow -->
+  <section class="pwa-ribbon" id="pwaRibbon" aria-label="نصب اپلیکیشن Titan3D">
+    <span class="pwa-ribbon__mark" aria-hidden="true">✦</span>
+    <span class="pwa-ribbon__copy"><strong>تجربه بهتر با اپ Titan3D</strong><small id="pwaHint">نصب سریع روی گوشی، تبلت یا کامپیوتر</small></span>
+    <button class="pwa-ribbon__install" id="pwaInstallBtn" type="button">نصب اپ</button>
+    <button class="pwa-ribbon__close" id="pwaDismiss" type="button" aria-label="بستن پیام نصب">×</button>
+  </section>
+
+  
+</body>
+</html>

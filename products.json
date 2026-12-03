@@ -1,0 +1,350 @@
+[
+  {
+    "id": "p1",
+    "name": "فیگور اژدهای چاپ سه‌بعدی",
+    "nameEn": "3D Printed Dragon Figure",
+    "category": "figures",
+    "categoryLabel": "فیگورهای چاپ سه‌بعدی",
+    "description": "فیگور اژدهای کلکسیونی با جزئیات بالا، مناسب دکور و هدیه.",
+    "price": 850000,
+    "oldPrice": 1100000,
+    "image": "p1.jpg",
+    "emoji": "🐉",
+    "badge": "پرفروش",
+    "featured": true,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "قرمز",
+      "طلایی"
+    ],
+    "dimensions": "۲۰×۱۵×۱۰ سانتی‌متر",
+    "material": "PLA+",
+    "availability": "موجود در انبار",
+    "model3d": null,
+    "options": {
+      "جنس چاپ": [
+        "PLA+",
+        "PETG",
+        "رزین"
+      ],
+      "اندازه": [
+        "استاندارد",
+        "بزرگ",
+        "سفارشی"
+      ]
+    },
+    "images": [],
+    "customFields": [
+      {
+        "label": "نام یا متن دلخواه",
+        "placeholder": "در صورت نیاز بنویسید",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "name": "اژدهای فلکسی مفصل‌دار",
+    "nameEn": "Articulated Flexi Dragon",
+    "category": "figures",
+    "categoryLabel": "فیگورهای چاپ سه‌بعدی",
+    "description": "اژدهای مفصل‌دار چاپ سه‌بعدی که به‌صورت کامل حرکت می‌کند. بسیار محبوب در میان کلکسیونرها.",
+    "price": 420000,
+    "oldPrice": 550000,
+    "image": "p2.jpg",
+    "emoji": "🐲",
+    "badge": "جدید",
+    "featured": true,
+    "isNew": true,
+    "inquiry": false,
+    "colors": [
+      "سبز",
+      "آبی",
+      "مشکی",
+      "بنفش"
+    ],
+    "dimensions": "۳۰ سانتی‌متر طول",
+    "material": "PLA",
+    "availability": "موجود",
+    "model3d": null,
+    "options": {
+      "فیلامنت": [
+        "PLA",
+        "PLA+",
+        "TPU"
+      ],
+      "اندازه": [
+        "۲۰ سانتی‌متر",
+        "۳۰ سانتی‌متر",
+        "۴۰ سانتی‌متر"
+      ]
+    },
+    "images": []
+  },
+  {
+    "id": "p3",
+    "name": "استند دسته بازی",
+    "nameEn": "Gaming Controller Stand",
+    "category": "gaming",
+    "categoryLabel": "اکسسوری گیمینگ",
+    "description": "استند اختصاصی برای دسته‌های PS5، Xbox و PC با طراحی مدرن.",
+    "price": 320000,
+    "oldPrice": null,
+    "image": "p3.jpg",
+    "emoji": "🎮",
+    "badge": null,
+    "featured": true,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "سفید"
+    ],
+    "dimensions": "۱۵×۱۰×۸ سانتی‌متر",
+    "material": "PETG",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p4",
+    "name": "جاکلیدی اسم سفارشی",
+    "nameEn": "Custom Name Keychain",
+    "category": "keychains",
+    "categoryLabel": "جاکلیدی",
+    "description": "جاکلیدی با اسم یا لوگوی دلخواه شما. قابل سفارشی‌سازی در رنگ و فونت.",
+    "price": 95000,
+    "oldPrice": 130000,
+    "image": "p4.jpg",
+    "emoji": "🔑",
+    "badge": "پرفروش",
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "سفید",
+      "قرمز",
+      "آبی",
+      "طلایی"
+    ],
+    "dimensions": "۶×۳ سانتی‌متر",
+    "material": "PLA",
+    "availability": "سفارشی‌سازی ۲ روزه",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p5",
+    "name": "نگهدارنده هدفون",
+    "nameEn": "Headphone Holder",
+    "category": "tools",
+    "categoryLabel": "ابزار کاربردی",
+    "description": "نگهدارنده رومیزی هدفون با طراحی مینیمال و پایه ضدلغزش.",
+    "price": 280000,
+    "oldPrice": null,
+    "image": "p5.jpg",
+    "emoji": "🎧",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "خاکستری"
+    ],
+    "dimensions": "۲۵×۱۲ سانتی‌متر",
+    "material": "PLA+",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p6",
+    "name": "چراغ ماه دکوری",
+    "nameEn": "Decorative Moon Lamp",
+    "category": "decor",
+    "categoryLabel": "دکوراسیون خانه",
+    "description": "چراغ ماه با بافت واقعی سطح ماه و نور گرم قابل تنظیم.",
+    "price": 650000,
+    "oldPrice": 850000,
+    "image": "p6.jpg",
+    "emoji": "🌙",
+    "badge": "ویژه",
+    "featured": true,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "سفید"
+    ],
+    "dimensions": "قطر ۱۵ سانتی‌متر",
+    "material": "PLA + LED",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p7",
+    "name": "سازمان‌دهنده کابل رومیزی",
+    "nameEn": "Desk Cable Organizer",
+    "category": "tools",
+    "categoryLabel": "ابزار کاربردی",
+    "description": "نگهدارنده کابل‌های شارژ و هدفون برای نظم میز کار.",
+    "price": 120000,
+    "oldPrice": null,
+    "image": "p7.jpg",
+    "emoji": "🔌",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "سفید"
+    ],
+    "dimensions": "۱۰×۵ سانتی‌متر",
+    "material": "PLA",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p8",
+    "name": "فیگور مینیاتوری کلکسیونی",
+    "nameEn": "Miniature Collectible Figures",
+    "category": "figures",
+    "categoryLabel": "فیگورهای چاپ سه‌بعدی",
+    "description": "ست فیگورهای مینیاتوری با جزئیات بالا، مناسب کلکسیون و هدیه.",
+    "price": 380000,
+    "oldPrice": 480000,
+    "image": "p8.jpg",
+    "emoji": "🗿",
+    "badge": "محدود",
+    "featured": false,
+    "isNew": true,
+    "inquiry": false,
+    "colors": [
+      "خاکستری",
+      "سفید",
+      "طلایی"
+    ],
+    "dimensions": "۱۰ سانتی‌متر ارتفاع",
+    "material": "رزین",
+    "availability": "موجود محدود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p9",
+    "name": "اکسسوری مکانیکی رومیزی",
+    "nameEn": "Mechanical Desk Accessories",
+    "category": "special",
+    "categoryLabel": "محصولات ویژه",
+    "description": "مجموعه اکسسوری‌های مکانیکی چاپ سه‌بعدی برای علاقه‌مندان به مهندسی.",
+    "price": 450000,
+    "oldPrice": null,
+    "image": "p9.jpg",
+    "emoji": "⚙️",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "نقره‌ای"
+    ],
+    "dimensions": "متغیر",
+    "material": "PETG",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p10",
+    "name": "قطعه سفارشی چاپ سه‌بعدی",
+    "nameEn": "Custom 3D Printed Parts",
+    "category": "custom",
+    "categoryLabel": "چاپ سفارشی",
+    "description": "ارسال فایل خود و دریافت قطعه چاپ‌شده با متریال و کیفیت دلخواه.",
+    "price": null,
+    "oldPrice": null,
+    "image": "p10.jpg",
+    "emoji": "🛠️",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": true,
+    "colors": [],
+    "dimensions": "بر اساس سفارش",
+    "material": "انتخابی",
+    "availability": "استعلامی",
+    "model3d": null,
+    "images": []
+  },
+  {
+    "id": "p11",
+    "name": "قرقره فیلامنت PLA+",
+    "nameEn": "PLA+ Filament Spool",
+    "category": "filament",
+    "categoryLabel": "فیلامنت و مواد",
+    "description": "قرقره فیلامنت PLA+ با کیفیت بالا و قطر ۱.۷۵ میلی‌متر.",
+    "price": 520000,
+    "oldPrice": null,
+    "image": "p11.jpg",
+    "emoji": "🧵",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی",
+      "سفید",
+      "قرمز",
+      "آبی",
+      "زرد"
+    ],
+    "dimensions": "۱ کیلوگرم",
+    "material": "PLA+",
+    "availability": "موجود",
+    "model3d": null,
+    "options": {
+      "وزن قرقره": [
+        "۵۰۰ گرم",
+        "۱ کیلوگرم"
+      ],
+      "نوع فیلامنت": [
+        "PLA",
+        "PLA+",
+        "PETG",
+        "TPU"
+      ]
+    },
+    "images": []
+  },
+  {
+    "id": "p12",
+    "name": "اکسسوری پرینتر سه‌بعدی",
+    "nameEn": "3D Printer Accessories",
+    "category": "printer",
+    "categoryLabel": "لوازم پرینتر سه‌بعدی",
+    "description": "مجموعه قطعات و لوازم جانبی پرینتر سه‌بعدی: نازل، فن‌داکت، نگهدارنده اسپول و...",
+    "price": 180000,
+    "oldPrice": null,
+    "image": "p12.jpg",
+    "emoji": "🖨️",
+    "badge": null,
+    "featured": false,
+    "isNew": false,
+    "inquiry": false,
+    "colors": [
+      "مشکی"
+    ],
+    "dimensions": "متغیر",
+    "material": "PETG",
+    "availability": "موجود",
+    "model3d": null,
+    "images": []
+  }
+]
